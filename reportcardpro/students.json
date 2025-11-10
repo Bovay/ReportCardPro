@@ -1,0 +1,311 @@
+[
+    {
+        "studentCode": 101,
+        "firstName": "Alice",
+        "lastName": "Smith",
+        "courses": [
+            {
+                "courseCode": "CS101",
+                "nickname": "Intro to Computer Science",
+                "assignments": [
+                    {
+                        "name": "Files Quiz",
+                        "grade": 85.5,
+                        "feedback": "Good work!"
+                    },
+                    {
+                        "name": "Report Card Pro",
+                        "grade": 92.0,
+                        "feedback": "Excellent effort!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "A",
+                    "collaboration": "B",
+                    "independentWork": "A",
+                    "responsibility": "B",
+                    "organization": "A",
+                    "selfRegulation": "B"
+                }
+            },
+            {
+                "courseCode": "MATH201",
+                "nickname": "Calculus I",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 78.0,
+                        "feedback": "Solid performance."
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 88.5,
+                        "feedback": "Well done!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "B",
+                    "collaboration": "A",
+                    "independentWork": "B",
+                    "responsibility": "A",
+                    "organization": "B",
+                    "selfRegulation": "A"
+                }
+            },
+            {
+                "courseCode": "ENG301",
+                "nickname": "Advanced English",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 95.0,
+                        "feedback": "Outstanding work!"
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 89.5,
+                        "feedback": "Very impressive!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "A",
+                    "collaboration": "A",
+                    "independentWork": "A",
+                    "responsibility": "A",
+                    "organization": "A",
+                    "selfRegulation": "A"
+                }
+            },
+            {
+                "courseCode": "PHY401",
+                "nickname": "Physics for Engineers",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 82.5,
+                        "feedback": "Great effort!"
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 90.0,
+                        "feedback": "Well executed!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "B",
+                    "collaboration": "A",
+                    "independentWork": "B",
+                    "responsibility": "A",
+                    "organization": "B",
+                    "selfRegulation": "A"
+                }
+            }
+        ]
+    },
+    {
+        "studentCode": 102,
+        "firstName": "Bob",
+        "lastName": "Johnson",
+        "courses": [
+            {
+                "courseCode": "CHEM101",
+                "nickname": "Chemistry Basics",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 88.0,
+                        "feedback": "Impressive work!"
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 92.5,
+                        "feedback": "Exceptional performance!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "A",
+                    "collaboration": "B",
+                    "independentWork": "A",
+                    "responsibility": "B",
+                    "organization": "A",
+                    "selfRegulation": "B"
+                }
+            },
+            {
+                "courseCode": "ECON202",
+                "nickname": "Microeconomics",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 79.5,
+                        "feedback": "Solid work!"
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 88.0,
+                        "feedback": "Well done!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "B",
+                    "collaboration": "A",
+                    "independentWork": "B",
+                    "responsibility": "A",
+                    "organization": "B",
+                    "selfRegulation": "A"
+                }
+            },
+            {
+                "courseCode": "PSYCH303",
+                "nickname": "Introduction to Psychology",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 94.0,
+                        "feedback": "Outstanding performance!"
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 87.5,
+                        "feedback": "Impressive effort!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "A",
+                    "collaboration": "A",
+                    "independentWork": "A",
+                    "responsibility": "A",
+                    "organization": "A",
+                    "selfRegulation": "A"
+                }
+            },
+            {
+                "courseCode": "STAT401",
+                "nickname": "Statistics for Researchers",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 81.0,
+                        "feedback": "Great job!"
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 89.5,
+                        "feedback": "Well executed!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "B",
+                    "collaboration": "A",
+                    "independentWork": "B",
+                    "responsibility": "A",
+                    "organization": "B",
+                    "selfRegulation": "A"
+                }
+            }
+        ]
+    },
+    {
+        "studentCode": 103,
+        "firstName": "Charlie",
+        "lastName": "Brown",
+        "courses": [
+            {
+                "courseCode": "ART101",
+                "nickname": "Introduction to Art History",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 90.5,
+                        "feedback": "Well done!"
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 88.0,
+                        "feedback": "Great effort!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "A",
+                    "collaboration": "B",
+                    "independentWork": "A",
+                    "responsibility": "B",
+                    "organization": "A",
+                    "selfRegulation": "B"
+                }
+            },
+            {
+                "courseCode": "PHIL201",
+                "nickname": "Philosophy of Ethics",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 82.0,
+                        "feedback": "Solid work!"
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 87.5,
+                        "feedback": "Well executed!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "B",
+                    "collaboration": "A",
+                    "independentWork": "B",
+                    "responsibility": "A",
+                    "organization": "B",
+                    "selfRegulation": "A"
+                }
+            },
+            {
+                "courseCode": "HIST301",
+                "nickname": "World History",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 88.5,
+                        "feedback": "Impressive work!"
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 90.0,
+                        "feedback": "Well done!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "A",
+                    "collaboration": "A",
+                    "independentWork": "A",
+                    "responsibility": "A",
+                    "organization": "A",
+                    "selfRegulation": "A"
+                }
+            },
+            {
+                "courseCode": "MUSC401",
+                "nickname": "Music Composition",
+                "assignments": [
+                    {
+                        "name": "Assignment1",
+                        "grade": 84.0,
+                        "feedback": "Great effort!"
+                    },
+                    {
+                        "name": "Assignment2",
+                        "grade": 91.5,
+                        "feedback": "Well executed!"
+                    }
+                ],
+                "learningSkills": {
+                    "initiative": "B",
+                    "collaboration": "A",
+                    "independentWork": "B",
+                    "responsibility": "A",
+                    "organization": "B",
+                    "selfRegulation": "A"
+                }
+            }
+        ]
+    }
+]

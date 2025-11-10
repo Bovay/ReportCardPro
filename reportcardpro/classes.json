@@ -1,0 +1,220 @@
+[
+  {
+    "courseCode": "CS101",
+    "nickname": "Intro to Computer Science",
+    "description": "Introduction to the fundamentals of computer science",
+    "assignments": [
+      {
+        "name": "Files Quiz",
+        "weight": 85,
+        "description": "Good work!"
+      },
+      {
+        "name": "Report Card Pro",
+        "weight": 15,
+        "description": "Excellent effort!"
+      }
+    ],
+    "students": ["Alice Smith"]
+  },
+  {
+    "courseCode": "MATH201",
+    "nickname": "Calculus I",
+    "description": "Fundamental principles of calculus",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 78.0,
+        "description": "Solid performance."
+      },
+      {
+        "name": "Assignment2",
+        "weight": 88.5,
+        "description": "Well done!"
+      }
+    ],
+    "students": ["Alice Smith"]
+  },
+  {
+    "courseCode": "ENG301",
+    "nickname": "Advanced English",
+    "description": "In-depth study of advanced English topics",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 95.0,
+        "description": "Outstanding work!"
+      },
+      {
+        "name": "Assignment2",
+        "weight": 89.5,
+        "description": "Very impressive!"
+      }
+    ],
+    "students": ["Alice Smith"]
+  },
+  {
+    "courseCode": "PHY401",
+    "nickname": "Physics for Engineers",
+    "description": "Physics principles for engineering students",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 82.5
+      },
+      {
+        "name": "Assignment2",
+        "weight": 90.0
+      }
+    ],
+    "students": ["Alice Smith"]
+  },
+  {
+    "courseCode": "CHEM101",
+    "nickname": "Chemistry Basics",
+    "description": "Foundational concepts in chemistry",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 88.0,
+        "description": "Impressive work!"
+      },
+      {
+        "name": "Assignment2",
+        "weight": 92.5,
+        "description": "Exceptional performance!"
+      }
+    ],
+    "students": ["Bob Johnson"]
+  },
+  {
+    "courseCode": "ECON202",
+    "nickname": "Microeconomics",
+    "description": "Introduction to microeconomic principles",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 79.5,
+        "description": "Solid work!"
+      },
+      {
+        "name": "Assignment2",
+        "weight": 88.0,
+        "description": "Well done!"
+      }
+    ],
+    "students": ["Bob Johnson"]
+  },
+  {
+    "courseCode": "PSYCH303",
+    "nickname": "Introduction to Psychology",
+    "description": "Exploration of fundamental psychological concepts",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 94.0,
+        "description": "Outstanding performance!"
+      },
+      {
+        "name": "Assignment2",
+        "weight": 87.5,
+        "description": "Impressive effort!"
+      }
+    ],
+    "students": ["Bob Johnson"]
+  },
+  {
+    "courseCode": "STAT401",
+    "nickname": "Statistics for Researchers",
+    "description": "Application of statistical methods in research",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 81.0,
+        "description": "Great job!"
+      },
+      {
+        "name": "Assignment2",
+        "weight": 89.5,
+        "description": "Well executed!"
+      }
+    ],
+    "students": ["Bob Johnson"]
+
+  },
+  {
+    "courseCode": "ART101",
+    "nickname": "Introduction to Art History",
+    "description": "Survey of art history principles",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 90.5,
+        "description": "Well done!"
+      },
+      {
+        "name": "Assignment2",
+        "weight": 88.0,
+        "description": "Great effort!"
+      }
+    ],
+    "students": ["Charlie Brown"]
+
+  },
+  {
+    "courseCode": "PHIL201",
+    "nickname": "Philosophy of Ethics",
+    "description": "Exploration of ethical philosophy",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 82.0,
+        "description": "Solid work!"
+      },
+      {
+        "name": "Assignment2",
+        "weight": 87.5,
+        "description": "Well executed!"
+      }
+    ],
+    "students": ["Charlie Brown"]
+
+  },
+  {
+    "courseCode": "HIST301",
+    "nickname": "World History",
+    "description": "Survey of world historical events",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 88.5,
+        "description": "Impressive work!"
+      },
+      {
+        "name": "Assignment2",
+        "weight": 90.0,
+        "description": "Well done!"
+      }
+    ],
+    "students": ["Charlie Brown"]
+
+  },
+  {
+    "courseCode": "MUSC401",
+    "nickname": "Music Composition",
+    "description": "Study of music composition techniques",
+    "assignments": [
+      {
+        "name": "Assignment1",
+        "weight": 84.0,
+        "description": "Great effort!"
+      },
+      {
+        "name": "Assignment2",
+        "weight": 91.5,
+        "description": "Well executed!"
+      }
+    ],
+    "students": ["Charlie Brown"]
+  }
+]
